@@ -53,7 +53,7 @@ impl<'a, T: Iterator<Item = &'a [u8]>> Iterator for LineIterator<'a, T> {
             self.cnt += 1;
             let sep = line.iter().position(|x| *x == b';');
             if let Some(sep) = sep {
-                line = <[u8]>::take(&mut line, ..sep).unwrap()
+                line = &line[..sep]
             };
             line = line.trim_ascii();
             if !line.is_empty() {

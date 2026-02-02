@@ -1,6 +1,4 @@
 #![feature(iter_intersperse)]
-#![feature(slice_take)]
-#![feature(byte_slice_trim_ascii)]
 #![feature(iterator_try_collect)]
 
 mod dis;
